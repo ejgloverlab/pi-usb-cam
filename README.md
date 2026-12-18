@@ -9,6 +9,8 @@ Modular, 3D-printed camera enclosures and mounts for behavioral video recording,
 
 ## Downloads
 
+[Download v2 (ZIP)](https://github.com/ejgloverlab/pi-usb-cam/archive/refs/tags/v2.zip) · [All versions](https://github.com/ejgloverlab/pi-usb-cam/releases)
+
 | Files | Purpose |
 | --- | --- |
 | [Print-ready STL files](print/) | Individual parts for slicing and printing |
@@ -67,7 +69,7 @@ The September 27, 2025 revision separates the M2 fasteners holding the LED board
 ## Versions
 
 - **v2** — integrated camera housing, interchangeable Pi enclosure options, articulated camera/LED mounts, and simplified cable routing.
-- **v1** — historical files associated with the 2022 publication, retained as a separate Git release; the original Thingiverse designs remain linked below.
+- **v1** — historical files associated with the 2022 publication. [View archived v1](https://github.com/ejgloverlab/pi-usb-cam/tree/v1) · [Download v1 (ZIP)](https://github.com/ejgloverlab/pi-usb-cam/archive/refs/tags/v1.zip).
 
 ## Citation & attribution
 
