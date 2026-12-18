@@ -52,7 +52,7 @@ The original design uses the Arducam day-night vision camera. The paper describe
 | Infill | At least 40% gyroid for stability |
 | Supports | As needed; use support interfaces where practical |
 
-The original v2 listing records BCN3D SIGMA printer settings. Its generic infill field shows 20%, while its written guidance recommends at least 40% gyroid for stability; the written recommendation is used pending confirmation.
+The original v2 listing records a BCN3D SIGMA printer. Use the written recommendation of at least 40% gyroid infill for stability.
 
 ### Assemble
 
@@ -77,7 +77,7 @@ Hou, S., & Glover, E. J. (2022). Pi USB Cam: A Simple and Affordable DIY Solutio
 
 ## License
 
-GloverLab's original listings identify the designs as Creative Commons Attribution–NonCommercial (CC BY-NC). See the [original listing](https://www.thingiverse.com/thing:6876821) for its license notice. Upstream attribution and terms for historical designs are preserved in the v1 documentation.
+The v2 designs and GloverLab-authored repository material are licensed under [Creative Commons Attribution–NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). See [LICENSE](LICENSE). Upstream attribution and applicable terms for historical designs are preserved in the v1 documentation.
 
 ## Contributing
 
