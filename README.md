@@ -24,8 +24,23 @@ The current printable files are in `print/`; editable Shapr3D and STEP files are
 
 - Choose the camera case and mounting parts appropriate for your installation.
 - Refer to the CAD model for screw and nut sizes.
-- Follow the paper below (Figs. 2–4 and associated supplementary material) for camera construction, firmware, configuration and IR LED wiring. The paper predates v2's enclosure design.
-- Detailed illustrated v2 LED enclosure assembly instructions are pending.
+- Follow the paper below (Figs. 2–4 and associated supplementary material) for camera construction, firmware, configuration and the original IR LED setup. The paper predates v2's enclosure design.
+- For the revised LED unit, follow the wiring instructions below. Detailed enclosure assembly instructions are still pending.
+
+## IR LED wiring (v2)
+
+The two original Arducam IR LED boards are wired in parallel using a short 22 AWG red/black harness and a 2-pin connector.
+
+<img src="docs/images/led-wiring-back.jpg" alt="Rear view of the IR LED unit and separated wiring harness" width="500">
+
+1. With power disconnected, prepare the harness with four ring terminals: two for positive (red) and two for ground (black). At one terminal of each polarity, crimp the supply lead and the jumper to the second board together into a single appropriately sized ring terminal. Insulate the crimps with heat-shrink tubing.
+2. Secure the red ring terminals to the two board pads marked `+` and the black terminals to the pads marked `−`. The boards are rotated 180° relative to one another, so the matching terminals are diagonally opposite in the rear view. Do not wire positive to negative.
+3. Route the two-pin connector through the enclosure opening. Fit heat sinks to the backs of both LED boards and keep the wires clear of the enclosure fasteners.
+4. The published setup powers these original boards from the Pi's 3.3 V and ground header pins (e.g., physical pins 1 and 6). Verify the board rating, actual supply voltage and connector polarity before applying power; do not substitute 5 V without confirming compatibility. Check for shorts and test illumination under low-light conditions.
+
+<img src="docs/images/led-wiring-front.jpg" alt="Front view showing the two LED lenses, photosensors and mounting screws" width="500">
+
+See Fig. 4 and Extended Data Figs. 4-1 and 4-2 of the paper below for the original connector and wire-crimping guidance.
 
 ## Updates
 
