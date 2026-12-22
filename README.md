@@ -42,6 +42,12 @@ The two original Arducam IR LED boards are wired in parallel using a short 22 AW
 
 See Fig. 4 and Extended Data Figs. 4-1 and 4-2 of the paper below for the original connector and wire-crimping guidance.
 
+## Additional views
+
+<img src="docs/images/installed-overview.jpg" alt="Pi USB Cam installation overview" width="300"> <img src="docs/images/installed-rear.jpg" alt="Pi USB Cam installation rear view" width="300">
+
+<img src="docs/images/cad-assembly-front.png" alt="Camera and LED mounting assembly front view" width="300">
+
 ## Updates
 
 - **2025-09-27:** Revised LED case: M2 screws and nuts secure the LED boards to the top; a separate M2.5 screw joins the enclosure halves and ball joint.
